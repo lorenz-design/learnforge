@@ -1,0 +1,1 @@
+import{r as e}from"./index-BHBU3zj7.js";var t=e();function n(e,n=3200){let[r,i]=(0,t.useState)(0),[a,o]=(0,t.useState)(!1),s=e-1,c=a&&r<s;return(0,t.useEffect)(()=>{if(!c)return;let e=setTimeout(()=>i(r+1),n);return()=>clearTimeout(e)},[c,r,n]),{step:r,count:e,running:c,go:e=>{o(!1),i(Math.min(s,Math.max(0,e)))},toggle:()=>{!c&&r===s&&i(0),o(!c)}}}export{n as t};
